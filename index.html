@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Genretor | using JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="Container">
+        <h1>Password Genretor</h1>
+
+        <div class="inputbox">
+            <input type="text" class="passbox" id="passbox">
+            <img id="copyicon" src="copy.png" alt="">
+        </div>
+
+        <input type="range" min="5" max="20" value="8" id="inputslider">
+
+        <div class="row">
+            <p>Password Length</p>
+            <span id="slidervalue">4</span>
+        </div>
+
+        <div class="row">
+            <label for="uppercase">Include uppercase Letter ( A - Z )</label>
+            <input type="checkbox" name="uppercase" id="uppercase">
+        </div>
+        <div class="row">
+            <label for="Lowercase">Include Lowercase Letter ( a - z )</label>
+            <input type="checkbox" name="lowercase" id="lowercase">
+        </div>
+        <div class="row">
+            <label for="Number">Include Number ( 0 - 9 )</label>
+            <input type="checkbox" name="Number" id="Number">
+        </div>
+        <div class="row">
+            <label for="Special">Include Special  Letter ( @$*! )</label>
+            <input type="checkbox" name="Special" id="Special">
+        </div>
+        <button type="button" class="genbtn" id="genbtn"><span></span>Generate Password</span></button>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

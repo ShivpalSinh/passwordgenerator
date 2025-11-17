@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    max-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+    /* color: #fff; */
+}
+
+.Container{
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 25px 32px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    color: #333333;
+    /* background:transparent; */
+    /* box-shadow: 5px 5px 8px #d5d3d3; */
+}
+
+.Container:hover{
+    box-shadow: 5px 5px 8px #d5d3d3;
+    transition: .1s ease-in;
+}
+.Container h1{
+    margin: 8px;
+}
+
+.passbox{
+    background-color: #fff;
+    border: none;
+    outline: none;
+    padding: 5px;
+    width: 100%;
+    margin-block:8px;
+    font-size: 18px;
+    border-radius: 4px;
+    background-color:rgb(0, 166, 249);
+    
+}
+
+.inputbox{
+    position: relative;
+}
+img{
+    position: absolute;
+    width: 20px;
+    bottom: 14.5px;
+    right: 5px;
+    cursor: pointer;
+}
+
+.row{
+    margin-block: 8px;
+    display: flex;
+}
+
+.row p,.row label{
+    flex-basis: 100%;
+    font-size: 16px;
+}
+
+.row input[type="checkbox"]{
+    width: 15px;
+    cursor: pointer;
+}
+
+button{
+    border: none;
+    outline: none;
+    font-size: 20px;
+    padding: 7px 0px;
+    border-radius: 4px;
+    color: #ffffff;
+    background-color: #08cf47;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+      /* transition: 0.2s ease-in-out; */
+      background-color: #08e34e;
+      transition: .2s ease-in-out;
+      transform: scale(1.03);
+}
